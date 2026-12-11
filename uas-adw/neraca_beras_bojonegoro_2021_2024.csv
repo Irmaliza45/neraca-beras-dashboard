@@ -1,0 +1,49 @@
+t,Tahun,Bulan,Bulan_No,Luas_Panen_Ha,Produksi_Beras_Ton,Sumber,Bagian
+1,2021,Januari,1,3562,10924,Data proyek magang BPS Kabupaten Bojonegoro (angka tetap 2021-2023),Latih
+2,2021,Februari,2,10664,32704,Data proyek magang BPS Kabupaten Bojonegoro (angka tetap 2021-2023),Latih
+3,2021,Maret,3,41759,127857,Data proyek magang BPS Kabupaten Bojonegoro (angka tetap 2021-2023),Latih
+4,2021,April,4,14424,43738,Data proyek magang BPS Kabupaten Bojonegoro (angka tetap 2021-2023),Latih
+5,2021,Mei,5,5486,14057,Data proyek magang BPS Kabupaten Bojonegoro (angka tetap 2021-2023),Latih
+6,2021,Juni,6,22713,58240,Data proyek magang BPS Kabupaten Bojonegoro (angka tetap 2021-2023),Latih
+7,2021,Juli,7,16078,41215,Data proyek magang BPS Kabupaten Bojonegoro (angka tetap 2021-2023),Latih
+8,2021,Agustus,8,1650,4231,Data proyek magang BPS Kabupaten Bojonegoro (angka tetap 2021-2023),Latih
+9,2021,September,9,3910,12030,Data proyek magang BPS Kabupaten Bojonegoro (angka tetap 2021-2023),Latih
+10,2021,Oktober,10,6580,20242,Data proyek magang BPS Kabupaten Bojonegoro (angka tetap 2021-2023),Latih
+11,2021,November,11,3781,11632,Data proyek magang BPS Kabupaten Bojonegoro (angka tetap 2021-2023),Latih
+12,2021,Desember,12,4002,12312,Data proyek magang BPS Kabupaten Bojonegoro (angka tetap 2021-2023),Latih
+13,2022,Januari,1,1602,5406,Data proyek magang BPS Kabupaten Bojonegoro (angka tetap 2021-2023),Latih
+14,2022,Februari,2,12711,42890,Data proyek magang BPS Kabupaten Bojonegoro (angka tetap 2021-2023),Latih
+15,2022,Maret,3,49075,163435,Data proyek magang BPS Kabupaten Bojonegoro (angka tetap 2021-2023),Latih
+16,2022,April,4,7751,24444,Data proyek magang BPS Kabupaten Bojonegoro (angka tetap 2021-2023),Latih
+17,2022,Mei,5,2481,6340,Data proyek magang BPS Kabupaten Bojonegoro (angka tetap 2021-2023),Latih
+18,2022,Juni,6,23745,60792,Data proyek magang BPS Kabupaten Bojonegoro (angka tetap 2021-2023),Latih
+19,2022,Juli,7,16401,41905,Data proyek magang BPS Kabupaten Bojonegoro (angka tetap 2021-2023),Latih
+20,2022,Agustus,8,2668,6817,Data proyek magang BPS Kabupaten Bojonegoro (angka tetap 2021-2023),Latih
+21,2022,September,9,3339,10587,Data proyek magang BPS Kabupaten Bojonegoro (angka tetap 2021-2023),Latih
+22,2022,Oktober,10,4625,14665,Data proyek magang BPS Kabupaten Bojonegoro (angka tetap 2021-2023),Latih
+23,2022,November,11,5612,17796,Data proyek magang BPS Kabupaten Bojonegoro (angka tetap 2021-2023),Latih
+24,2022,Desember,12,3656,11593,Data proyek magang BPS Kabupaten Bojonegoro (angka tetap 2021-2023),Latih
+25,2023,Januari,1,2152,6967,Data proyek magang BPS Kabupaten Bojonegoro (angka tetap 2021-2023),Latih
+26,2023,Februari,2,29810,96396,Data proyek magang BPS Kabupaten Bojonegoro (angka tetap 2021-2023),Latih
+27,2023,Maret,3,32453,103446,Data proyek magang BPS Kabupaten Bojonegoro (angka tetap 2021-2023),Latih
+28,2023,April,4,6478,19215,Data proyek magang BPS Kabupaten Bojonegoro (angka tetap 2021-2023),Latih
+29,2023,Mei,5,8882,24393,Data proyek magang BPS Kabupaten Bojonegoro (angka tetap 2021-2023),Latih
+30,2023,Juni,6,28942,79531,Data proyek magang BPS Kabupaten Bojonegoro (angka tetap 2021-2023),Latih
+31,2023,Juli,7,5564,15280,Data proyek magang BPS Kabupaten Bojonegoro (angka tetap 2021-2023),Latih
+32,2023,Agustus,8,3305,9076,Data proyek magang BPS Kabupaten Bojonegoro (angka tetap 2021-2023),Latih
+33,2023,September,9,3750,13221,Data proyek magang BPS Kabupaten Bojonegoro (angka tetap 2021-2023),Latih
+34,2023,Oktober,10,5138,18115,Data proyek magang BPS Kabupaten Bojonegoro (angka tetap 2021-2023),Latih
+35,2023,November,11,4013,14151,Data proyek magang BPS Kabupaten Bojonegoro (angka tetap 2021-2023),Latih
+36,2023,Desember,12,2225,7846,Data proyek magang BPS Kabupaten Bojonegoro (angka tetap 2021-2023),Latih
+37,2024,Januari,1,2740,9140,"BPS Kabupaten Bojonegoro (2025), Gambar 2.1 dan 2.3 (ribu, 2 desimal)",Uji
+38,2024,Februari,2,7180,23970,"BPS Kabupaten Bojonegoro (2025), Gambar 2.1 dan 2.3 (ribu, 2 desimal)",Uji
+39,2024,Maret,3,21190,70530,"BPS Kabupaten Bojonegoro (2025), Gambar 2.1 dan 2.3 (ribu, 2 desimal)",Uji
+40,2024,April,4,31240,103830,"BPS Kabupaten Bojonegoro (2025), Gambar 2.1 dan 2.3 (ribu, 2 desimal)",Uji
+41,2024,Mei,5,11060,29680,"BPS Kabupaten Bojonegoro (2025), Gambar 2.1 dan 2.3 (ribu, 2 desimal)",Uji
+42,2024,Juni,6,17630,47770,"BPS Kabupaten Bojonegoro (2025), Gambar 2.1 dan 2.3 (ribu, 2 desimal)",Uji
+43,2024,Juli,7,15480,42020,"BPS Kabupaten Bojonegoro (2025), Gambar 2.1 dan 2.3 (ribu, 2 desimal)",Uji
+44,2024,Agustus,8,7370,20040,"BPS Kabupaten Bojonegoro (2025), Gambar 2.1 dan 2.3 (ribu, 2 desimal)",Uji
+45,2024,September,9,4730,17280,"BPS Kabupaten Bojonegoro (2025), Gambar 2.1 dan 2.3 (ribu, 2 desimal)",Uji
+46,2024,Oktober,10,4900,17900,"BPS Kabupaten Bojonegoro (2025), Gambar 2.1 dan 2.3 (ribu, 2 desimal)",Uji
+47,2024,November,11,4950,18080,"BPS Kabupaten Bojonegoro (2025), Gambar 2.1 dan 2.3 (ribu, 2 desimal)",Uji
+48,2024,Desember,12,2750,10030,"BPS Kabupaten Bojonegoro (2025), Gambar 2.1 dan 2.3 (ribu, 2 desimal)",Uji
